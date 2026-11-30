@@ -8,4 +8,4 @@ I also lead a team of AI agents run the way I learned in the military: clear int
 
 **What I work on:** operations design, process and tooling consolidation, partnerships, and putting AI agent teams to work in small businesses.
 
-📫 Connect with me on LinkedIn.
+📫 Connect with me on LinkedIn: [Kayode Okewusi](https://www.linkedin.com/in/kayode-okewusi/)
